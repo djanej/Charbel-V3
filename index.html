@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Eagle Charbel | Attorney at Law & Professional Objector</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+Pro:wght@300;400;600&display=swap');
+        
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .font-sans {
+            font-family: 'Source Sans Pro', sans-serif;
+        }
+        
+        .hero-pattern {
+            background-image: radial-gradient(circle at 25% 25%, #4f46e5 0%, transparent 55%), 
+                             radial-gradient(circle at 75% 75%, #ec4899 0%, transparent 55%);
+        }
+        
+        .gavel-animation {
+            animation: gavelSwing 3s ease-in-out infinite;
+        }
+        
+        @keyframes gavelSwing {
+            0%, 100% { transform: rotate(-5deg); }
+            50% { transform: rotate(5deg); }
+        }
+        
+        .testimonial-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .legal-document {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            border-left: 4px solid #4f46e5;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <i data-feather="scale" class="h-8 w-8 text-indigo-600"></i>
+                        <span class="ml-2 text-xl font-serif font-bold text-gray-900">Charbel's Law Lair</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-gray-700 hover:text-indigo-600 transition-colors">Services</a>
+                    <a href="#about" class="text-gray-700 hover:text-indigo-600 transition-colors">About</a>
+                    <a href="#testimonials" class="text-gray-700 hover:text-indigo-600 transition-colors">Happy Clients</a>
+                    <a href="#contact" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors">Object Now!</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-gray-700">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-pattern min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="text-center">
+                <h1 class="text-5xl md:text-7xl font-serif font-bold text-white mb-6">
+                    Objection!<br>
+                    <span class="text-pink-500">Your Honor</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
+                    Charbel: The lawyer who objects so hard, even your problems start questioning their life choices.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <button class="bg-pink-500 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-pink-600 transition-colors flex items-center">
+                        <i data-feather="phone-call" class="mr-2"></i>
+                        Free Consultation (No, Seriously)
+                    </button>
+                    <button class="border-2 border-white text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-white hover:text-gray-900 transition-colors">
+                        Learn My Objection Style
+                    </button>
+                </div>
+                <div class="mt-12 gavel-animation">
+                    <i data-feather="hammer" class="h-16 w-16 text-white mx-auto"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif font-bold text-gray-900 mb-4">Legal Services That Don't Suck</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    I specialize in making legal stuff slightly less boring and way more effective.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-gray-50 p-8 rounded-xl border border-gray-200 hover:border-indigo-300 transition-colors">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">
+                        <i data-feather="shield" class="text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-gray-900 mb-3">Objection Overload</h3>
+                    <p class="text-gray-600 mb-4">
+                        I'll object so much, the opposition will forget what they were even saying. It's like legal karaoke, but with more objections.
+                    </p>
+                    <div class="text-sm text-indigo-600 font-semibold">Objection Count: ∞</div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-gray-50 p-8 rounded-xl border border-gray-200 hover:border-pink-300 transition-colors">
+                    <div class="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center mb-4">
+                        <i data-feather="file-text" class="text-pink-600"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-gray-900 mb-3">Paperwork Wizardry</h3>
+                    <p class="text-gray-600 mb-4">
+                        I make paperwork disappear faster than your ex's promises. Legal documents so clean, they sparkle.
+                    </p>
+                    <div class="text-sm text-pink-600 font-semibold">Paperwork Reduced: 99.9%</div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-gray-50 p-8 rounded-xl border border-gray-200 hover:border-indigo-300 transition-colors">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">
+                        <i data-feather="dollar-sign" class="text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold text-gray-900 mb-3">Billable Hours Comedy</h3>
+                    <p class="text-gray-600 mb-4">
+                        My invoices come with free dad jokes. Because legal fees should at least be entertaining.
+                    </p>
+                    <div class="text-sm text-indigo-600 font-semibold">Laughs Included: Always</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-serif font-bold mb-6">Meet Charbel</h2>
+                    <p class="text-lg text-gray-300 mb-6">
+                        I'm not your typical lawyer. I wear suits that fit, tell jokes that land (sometimes), and object with the precision of a surgeon who's had too much coffee.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i data-feather="check-circle" class="text-green-400 mr-3"></i>
+                            <span>Certified Professional Objector™</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-feather="check-circle" class="text-green-400 mr-3"></i>
+                            <span>Can find loopholes in your grandmother's cookie recipe</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-feather="check-circle" class="text-green-400 mr-3"></i>
+                            <span>Makes legal jargon sound almost human</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="bg-indigo-600 rounded-2xl p-8 legal-document">
+                        <h3 class="text-xl font-serif font-bold mb-4">Charbel's Legal Philosophy:</h3>
+                        <p class="text-gray-700 italic">
+                            "If the law doesn't make sense, we'll object until it does. Or until the judge gets hungry. Either way, we win."
+                        </p>
+                    </div>
+                    <div class="absolute -bottom-6 -right-6 bg-pink-500 rounded-2xl p-6 w-3/4">
+                        <div class="text-3xl font-bold">420+</div>
+                        <div class="text-sm">Objections Sustained (Nice)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif font-bold text-gray-900 mb-4">What Clients Say (When They're Not Crying Tears of Joy)</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card bg-gray-50 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center">
+                            <i data-feather="user" class="text-indigo-600"></i>
+                        </div>
+                        <div class="ml-4">
+                            <div class="font-semibold text-gray-900">Sarah M.</div>
+                            <div class="text-sm text-gray-500">Formerly Sued Neighbor</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Charbel objected so hard, my neighbor's dog started barking in legal terms. 10/10 would get sued again."
+                    </p>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card bg-gray-50 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-pink-100 rounded-full flex items-center justify-center">
+                            <i data-feather="user" class="text-pink-600"></i>
+                        </div>
+                        <div class="ml-4">
+                            <div class="font-semibold text-gray-900">Mike R.</div>
+                            <div class="text-sm text-gray-500">Business Owner</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "His objections are so legendary, other lawyers take notes. My contract dispute was settled before I finished my coffee."
+                    </p>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card bg-gray-50 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center">
+                            <i data-feather="user" class="text-indigo-600"></i>
+                        </div>
+                        <div class="ml-4">
+                            <div class="font-semibold text-gray-900">The Judge</div>
+                            <div class="text-sm text-gray-500">Probably</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "I've never sustained so many objections in my career. Charbel makes court almost... fun? Objection sustained."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-indigo-600 to-pink-600 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-serif font-bold mb-6">Ready to Make Your Legal Problems Object?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">
+                Let's turn your legal nightmares into slightly confusing but ultimately victorious dreams.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-white text-indigo-600 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-gray-100 transition-colors flex items-center justify-center">
+                    <i data-feather="phone" class="mr-2"></i>
+                    Call Now: 1-800-OBJECTION
+                </button>
+                <button class="border-2 border-white text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-white hover:text-indigo-600 transition-colors">
+                    Send a Strongly Worded Email
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i data-feather="scale" class="h-6 w-6 text-indigo-400"></i>
+                        <span class="ml-2 text-lg font-serif font-bold">Charbel's Law Lair</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">
+                        Making law slightly less terrible since yesterday.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Quick Objections</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Hearsay!</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Relevance!</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Foundation!</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Speculation!</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Legal Stuff (Ironically)</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Cookie Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Objection Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold mb-4">Find Me Objecting</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i data-feather="linkedin"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i data-feather="instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm text-gray-400">
+                <p>&copy; 2024 Charbel's Law Lair. All objections reserved. Probably.</p>
+                <p class="mt-2">Disclaimer: This website is 90% jokes and 10% actual legal advice. Maybe.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const navLinks = document.querySelector('nav .hidden');
+            
+            mobileMenuButton.addEventListener('click', function() {
+                if (navLinks.classList.contains('hidden')) {
+                    navLinks.classList.remove('hidden');
+                    navLinks.classList.add('flex', 'flex-col', 'absolute', 'top-16', 'left-0', 'right-0', 'bg-white', 'shadow-lg', 'p-4');
+                } else {
+                    navLinks.classList.add('hidden');
+                    navLinks.classList.remove('flex', 'flex-col', 'absolute', 'top-16', 'left-0', 'right-0', 'bg-white', 'shadow-lg', 'p-4');
+                }
+            });
+
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Initialize Feather Icons
+            feather.replace();
+        });
+    </script>
+
+</body>
+</html>
